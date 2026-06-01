@@ -1,0 +1,6 @@
+{
+  "name": "Lua Client Server",
+  "description": "A startup environment and landing page designed for a future Lua client-server integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
